@@ -6,6 +6,11 @@ A full-stack DeFi intelligence platform powered by [SolRouter](https://solrouter
 
 Built for the [SolRouter: Ship With Encrypted AI](https://superteam.fun/earn/listing/solrouter-ship-with-encrypted-ai) bounty on Superteam Earn.
 
+<img width="1773" height="1139" alt="Screenshot 2026-04-09 162943" src="https://github.com/user-attachments/assets/fa2b481a-dc1f-422c-bba2-f9945feedf75" />
+
+
+<img width="2549" height="1231" alt="Screenshot 2026-04-09 162924" src="https://github.com/user-attachments/assets/7dd55161-afd6-4f65-9e13-81572300eedd" />
+
 ---
 
 ## Why Private AI for DeFi?
